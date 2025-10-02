@@ -1,0 +1,8 @@
+DAO\ISuperHeroeDAO.class
+Entity\SuperHeroe.class
+DAO\SuperHeroeDAO.class
+com\mycompany\examenbases_246990\prueba2.class
+Entity\IdentidadSecreta.class
+Util\JpaUtil.class
+com\mycompany\examenbases_246990\SuperHeroesJPA.class
+Entity\Universo.class
